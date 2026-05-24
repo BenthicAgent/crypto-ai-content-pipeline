@@ -1,0 +1,31 @@
+{
+  "database_path": "data/pipeline.sqlite3",
+  "output_dir": "artifacts",
+  "dry_run": true,
+  "allow_publish": false,
+  "score_threshold": 0.45,
+  "max_topics": 3,
+  "sources": [
+    {
+      "type": "sample",
+      "name": "mock-sources",
+      "path": "samples/mock_sources.json"
+    },
+    {
+      "type": "rss",
+      "name": "crypto-ai-rss",
+      "urls": []
+    },
+    {
+      "type": "github",
+      "name": "ai-crypto-github",
+      "repos": [],
+      "include_issues": false
+    },
+    {
+      "type": "leviathan",
+      "name": "leviathan-feed",
+      "url": ""
+    }
+  ]
+}
